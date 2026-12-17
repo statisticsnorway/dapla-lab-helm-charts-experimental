@@ -209,9 +209,9 @@ spec:
           resources:
             requests:
               cpu: {{ .Values.resources.cpu | quote }}
-              memory: {{ $memoryGi }}Gi
+              memory: {{ printf "%dGi" $memoryGi | quote }}
             limits:
-              memory: {{ $memoryGi }}Gi
+              memory: {{ printf "%dGi" $memoryGi | quote }}
           volumeMounts:
             - mountPath: {{ printf "/home/%v/work" .Values.environment.user | quote }}
               subPath: work
