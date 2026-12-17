@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ printf "%v-opencode" (include "library-chart.fullname" .) | quote }}
+  labels:
+    {{- include "library-chart.labels" . | nindent 4 }}
+data:
+  opencode.jsonc: |
+{{ .Files.Get "files/opencode.jsonc" | indent 4 }}

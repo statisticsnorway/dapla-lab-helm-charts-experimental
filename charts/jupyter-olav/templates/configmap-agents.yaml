@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ printf "%v-agents" (include "library-chart.fullname" .) | quote }}
+  labels:
+    {{- include "library-chart.labels" . | nindent 4 }}
+data:
+  AGENTS.md: |
+{{ .Files.Get "files/AGENTS.md" | indent 4 }}
