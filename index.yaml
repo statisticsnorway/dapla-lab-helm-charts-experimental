@@ -3872,6 +3872,30 @@ entries:
     urls:
     - https://github.com/statisticsnorway/dapla-lab-helm-charts-experimental/releases/download/jupyter-kenneth-0.3.12/jupyter-kenneth-0.3.12.tgz
     version: 0.3.12
+  jupyter-olav:
+  - apiVersion: v2
+    created: "2026-12-17T09:46:39.799505015Z"
+    dependencies:
+    - name: library-chart
+      repository: https://statisticsnorway.github.io/dapla-lab-helm-charts-library
+      version: 4.8.1
+    description: Minimal Jupyterlab med Python og R. Brukeren kan selv installere
+      pakker.
+    digest: 30e18b5a15a9dbcb44c12649825e1b76d5d8364fad90e7cbaaf0151ef9171809
+    home: https://manual.dapla.ssb.no/statistikkere/jupyter.html
+    icon: https://raw.githubusercontent.com/statisticsnorway/dapla-lab-helm-charts-services/d881cef65161a7209ac7c85fbcb6608581249dc1/icons/jupyter.png
+    keywords:
+    - Jupyter
+    - Python
+    name: jupyter-olav
+    sources:
+    - https://github.com/statisticsnorway/dapla-lab-helm-charts-standard-test
+    - https://github.com/statisticsnorway/dapla-lab-helm-charts-library
+    - https://github.com/statisticsnorway/dapla-lab-images
+    type: application
+    urls:
+    - https://github.com/statisticsnorway/dapla-lab-helm-charts-experimental/releases/download/jupyter-olav-0.18.46/jupyter-olav-0.18.46.tgz
+    version: 0.18.46
   jupyter-playground:
   - apiVersion: v2
     created: "2024-10-29T10:01:35.069604182Z"
@@ -10410,4 +10434,4 @@ entries:
     urls:
     - https://github.com/statisticsnorway/dapla-lab-helm-charts-experimental/releases/download/vscode-python-tni-1.0.0/vscode-python-tni-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-17T08:06:22.271235668Z"
+generated: "2026-12-17T09:46:39.799834282Z"
