@@ -90,6 +90,7 @@ istio:
   hostname: chart-example.local
 resources:
   cpu: ''
+  memoryProfile: Standard
   memory: ''
 diskplass:
   enabled: true

@@ -69,8 +69,17 @@
       "title" : "Ressurser",
       "description" : "Velg minimum mengde RAM og CPU som skal være tilgjengelig i tjenesten.",
       "type" : "object",
-      "x-onyxia" : {
-        "overwriteSchemaWith" : "dapla/resources-ide.json"
+      "properties" : {
+        "cpu" : {
+          "type" : "string",
+          "default" : ""
+        },
+        "memoryProfile" : {
+          "title" : "Minne",
+          "type" : "string",
+          "default" : "Standard",
+          "enum" : ["Standard", "Moderat", "Høy", "Kraftig", "Ekstremt"]
+        }
       }
     },
     "diskplass" : {
