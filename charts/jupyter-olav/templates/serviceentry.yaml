@@ -1,0 +1,20 @@
+{{ include "library-chart.serviceentry" . }}
+{{- if or .Values.avansert.parquedit.enabled .Values.avansert.database.instance }}
+---
+apiVersion: networking.istio.io/v1beta1
+kind: ServiceEntry
+metadata:
+  name: {{ printf "%v-cloudsql-serviceentry" (include "library-chart.fullname" .) | quote }}
+spec:
+  hosts:
+    - "dummy-10.100.0.0.ssb"
+  addresses:
+    - 10.100.0.0/22
+  exportTo:
+    - "."
+  ports:
+    - name: tcp
+      number: 3307
+      protocol: tcp
+  location: MESH_EXTERNAL
+{{- end }}
