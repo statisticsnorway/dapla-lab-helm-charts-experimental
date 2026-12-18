@@ -11,7 +11,7 @@ sources:
   - https://github.com/statisticsnorway/dapla-lab-helm-charts-library
   - https://github.com/statisticsnorway/dapla-lab-images
 type: application
-version: 0.18.46
+version: 0.18.47
 dependencies:
   - name: library-chart
     version: 4.8.1

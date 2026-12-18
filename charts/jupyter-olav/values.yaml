@@ -91,6 +91,7 @@ istio:
 resources:
   cpu: ''
   memory: ''
+  memoryProfile: Standard
 diskplass:
   enabled: true
   accessMode: ReadWriteOnce
