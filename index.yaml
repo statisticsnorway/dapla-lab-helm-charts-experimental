@@ -3874,6 +3874,29 @@ entries:
     version: 0.3.12
   jupyter-olav:
   - apiVersion: v2
+    created: "2026-12-18T07:14:40.067025479Z"
+    dependencies:
+    - name: library-chart
+      repository: https://statisticsnorway.github.io/dapla-lab-helm-charts-library
+      version: 4.8.1
+    description: Minimal Jupyterlab med Python og R. Brukeren kan selv installere
+      pakker.
+    digest: 689f9b1b16c134fa97c23042256ced7239e6081f7e915e68a21082b1f496f3bb
+    home: https://manual.dapla.ssb.no/statistikkere/jupyter.html
+    icon: https://raw.githubusercontent.com/statisticsnorway/dapla-lab-helm-charts-services/d881cef65161a7209ac7c85fbcb6608581249dc1/icons/jupyter.png
+    keywords:
+    - Jupyter
+    - Python
+    name: jupyter-olav
+    sources:
+    - https://github.com/statisticsnorway/dapla-lab-helm-charts-standard-test
+    - https://github.com/statisticsnorway/dapla-lab-helm-charts-library
+    - https://github.com/statisticsnorway/dapla-lab-images
+    type: application
+    urls:
+    - https://github.com/statisticsnorway/dapla-lab-helm-charts-experimental/releases/download/jupyter-olav-0.18.47/jupyter-olav-0.18.47.tgz
+    version: 0.18.47
+  - apiVersion: v2
     created: "2026-12-17T09:46:39.799505015Z"
     dependencies:
     - name: library-chart
@@ -10434,4 +10457,4 @@ entries:
     urls:
     - https://github.com/statisticsnorway/dapla-lab-helm-charts-experimental/releases/download/vscode-python-tni-1.0.0/vscode-python-tni-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-17T09:46:39.799834282Z"
+generated: "2026-12-18T07:14:40.0678933Z"
