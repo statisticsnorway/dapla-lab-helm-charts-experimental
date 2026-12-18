@@ -86,7 +86,6 @@ Minimal Jupyterlab med Python og R. Brukeren kan selv installere pakker.
 | repository.pipRepository | string | `""` |  |
 | resources.cpu | string | `""` |  |
 | resources.memory | string | `""` |  |
-| resources.memoryProfile | string | `"Standard"` |  |
 | security.allowlist.enabled | bool | `false` |  |
 | security.allowlist.ip | string | `"0.0.0.0/0"` |  |
 | security.networkPolicy.enabled | bool | `false` |  |
