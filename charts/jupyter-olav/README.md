@@ -1,6 +1,6 @@
 # jupyter-olav
 
-![Version: 0.18.46](https://img.shields.io/badge/Version-0.18.46-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 0.18.47](https://img.shields.io/badge/Version-0.18.47-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 Minimal Jupyterlab med Python og R. Brukeren kan selv installere pakker.
 
@@ -86,6 +86,7 @@ Minimal Jupyterlab med Python og R. Brukeren kan selv installere pakker.
 | repository.pipRepository | string | `""` |  |
 | resources.cpu | string | `""` |  |
 | resources.memory | string | `""` |  |
+| resources.memoryProfile | string | `"Standard"` |  |
 | security.allowlist.enabled | bool | `false` |  |
 | security.allowlist.ip | string | `"0.0.0.0/0"` |  |
 | security.networkPolicy.enabled | bool | `false` |  |
